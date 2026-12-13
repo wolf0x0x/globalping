@@ -160,14 +160,6 @@
     "status": "unchecked"
   },
   {
-    "ip": "192.111.135.18:18301",
-    "location": "US",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
     "ip": "192.252.211.197:14921",
     "location": "US",
     "type": "SOCKS5",
@@ -314,6 +306,14 @@
   {
     "ip": "174.75.211.193:4145",
     "location": "US",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "103.163.244.106:1080",
+    "location": "IN",
     "type": "SOCKS5",
     "speed": "Unverified",
     "latency": null,
