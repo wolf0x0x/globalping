@@ -88,31 +88,7 @@
     "status": "unchecked"
   },
   {
-    "ip": "192.111.138.29:4145",
-    "location": "CA",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
-    "ip": "192.111.137.34:18765",
-    "location": "CA",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
-    "ip": "192.111.135.17:18302",
-    "location": "US",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
-    "ip": "192.111.139.163:19404",
+    "ip": "192.111.129.145:16894",
     "location": "CA",
     "type": "SOCKS5",
     "speed": "Unverified",
@@ -192,14 +168,6 @@
     "status": "unchecked"
   },
   {
-    "ip": "72.214.108.67:4145",
-    "location": "US",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
     "ip": "98.191.0.37:4145",
     "location": "US",
     "type": "SOCKS5",
@@ -224,30 +192,6 @@
     "status": "unchecked"
   },
   {
-    "ip": "206.220.175.2:4145",
-    "location": "US",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
-    "ip": "67.201.33.10:25283",
-    "location": "US",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
-    "ip": "128.199.37.92:1080",
-    "location": "NL",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
     "ip": "98.191.0.47:4145",
     "location": "US",
     "type": "SOCKS5",
@@ -264,7 +208,7 @@
     "status": "unchecked"
   },
   {
-    "ip": "103.103.146.149:7080",
+    "ip": "103.76.149.140:1080",
     "location": "ID",
     "type": "SOCKS5",
     "speed": "Unverified",
@@ -272,8 +216,8 @@
     "status": "unchecked"
   },
   {
-    "ip": "202.62.55.95:1080",
-    "location": "KH",
+    "ip": "103.197.241.209:1080",
+    "location": "MN",
     "type": "SOCKS5",
     "speed": "Unverified",
     "latency": null,
@@ -281,22 +225,6 @@
   },
   {
     "ip": "15.204.235.27:1080",
-    "location": "US",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
-    "ip": "124.248.177.44:1080",
-    "location": "KH",
-    "type": "SOCKS5",
-    "speed": "Unverified",
-    "latency": null,
-    "status": "unchecked"
-  },
-  {
-    "ip": "47.85.37.60:1080",
     "location": "US",
     "type": "SOCKS5",
     "speed": "Unverified",
@@ -314,6 +242,78 @@
   {
     "ip": "123.58.219.171:10808",
     "location": "HK",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "72.205.0.67:4145",
+    "location": "US",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "47.245.165.201:1080",
+    "location": "DE",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "102.69.146.59:7080",
+    "location": "NG",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "5.255.117.250:1080",
+    "location": "NL",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "45.61.188.134:44499",
+    "location": "US",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "130.255.94.32:5080",
+    "location": "IQ",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "103.236.190.197:1080",
+    "location": "ID",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "223.25.109.146:8199",
+    "location": "ID",
+    "type": "SOCKS5",
+    "speed": "Unverified",
+    "latency": null,
+    "status": "unchecked"
+  },
+  {
+    "ip": "158.101.8.92:1080",
+    "location": "US",
     "type": "SOCKS5",
     "speed": "Unverified",
     "latency": null,
